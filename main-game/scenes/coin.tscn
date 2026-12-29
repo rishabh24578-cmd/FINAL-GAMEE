@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://b66w85hb8fkiq"]
+
+[ext_resource type="Script" uid="uid://fqleararc2pn" path="res://script/coin.gd" id="1_i64fm"]
+[ext_resource type="Texture2D" uid="uid://c78vs3n760kqd" path="res://assests/coin_sheet.png" id="2_11l1o"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d14el"]
+atlas = ExtResource("2_11l1o")
+region = Rect2(0, 0, 232, 239)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ikuy"]
+atlas = ExtResource("2_11l1o")
+region = Rect2(232, 0, 232, 239)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnlwo"]
+atlas = ExtResource("2_11l1o")
+region = Rect2(464, 0, 232, 239)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jig8b"]
+atlas = ExtResource("2_11l1o")
+region = Rect2(696, 0, 232, 239)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmuha"]
+atlas = ExtResource("2_11l1o")
+region = Rect2(928, 0, 232, 239)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfxoj"]
+atlas = ExtResource("2_11l1o")
+region = Rect2(1160, 0, 232, 239)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jsmju"]
+atlas = ExtResource("2_11l1o")
+region = Rect2(1392, 0, 232, 239)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ir15t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d14el")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ikuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnlwo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jig8b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xmuha")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kfxoj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jsmju")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ca42v"]
+radius = 80.622574
+
+[node name="Coin" type="Area2D" unique_id=1305402669]
+scale = Vector2(0.13, 0.13)
+script = ExtResource("1_i64fm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=188368560]
+sprite_frames = SubResource("SpriteFrames_ir15t")
+autoplay = "default"
+frame = 2
+frame_progress = 0.8938253
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=35205832]
+shape = SubResource("CircleShape2D_ca42v")

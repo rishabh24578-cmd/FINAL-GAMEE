@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://csn5ym4j0c2bn"]
+
+[ext_resource type="Script" uid="uid://b2oxq5ocb1m81" path="res://script/collision_shape_2d.gd" id="1_svk5y"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_iywne"]
+distance = -370.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_p57ef"]
+normal = Vector2(-0.021972716, 0.9997586)
+distance = -1024.5107
+
+[node name="Area2D" type="Area2D" unique_id=1426648116]
+script = ExtResource("1_svk5y")
+
+[node name="killzonedown" type="CollisionShape2D" parent="." unique_id=2117786643]
+shape = SubResource("WorldBoundaryShape2D_iywne")
+
+[node name="killzoneup" type="CollisionShape2D" parent="." unique_id=1691380043]
+shape = SubResource("WorldBoundaryShape2D_p57ef")
